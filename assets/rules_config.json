@@ -1,0 +1,112 @@
+{
+  "profiles": {
+    "default": {
+      "min_sentence_stdev": 4.5,
+      "max_flat_streak": 4,
+      "flat_streak_tolerance": 3,
+      "min_paragraph_cv": 0.15,
+      "max_signpost_per_100": 0.8,
+      "max_em_dash_per_100": 1.2,
+      "max_nominalization_per_100": 2.0,
+      "max_triads_per_100": 0.8
+    },
+    "technical": {
+      "min_sentence_stdev": 3.8,
+      "max_flat_streak": 5,
+      "flat_streak_tolerance": 3,
+      "min_paragraph_cv": 0.12,
+      "max_signpost_per_100": 1.0,
+      "max_em_dash_per_100": 1.0,
+      "max_nominalization_per_100": 2.8,
+      "max_triads_per_100": 1.0
+    },
+    "fiction": {
+      "min_sentence_stdev": 5.2,
+      "max_flat_streak": 4,
+      "flat_streak_tolerance": 3,
+      "min_paragraph_cv": 0.2,
+      "max_signpost_per_100": 0.3,
+      "max_em_dash_per_100": 1.5,
+      "max_nominalization_per_100": 1.0,
+      "max_triads_per_100": 0.5
+    },
+    "strict": {
+      "min_sentence_stdev": 5.5,
+      "max_flat_streak": 3,
+      "flat_streak_tolerance": 3,
+      "min_paragraph_cv": 0.2,
+      "max_signpost_per_100": 0.4,
+      "max_em_dash_per_100": 0.6,
+      "max_nominalization_per_100": 1.2,
+      "max_triads_per_100": 0.4
+    }
+  },
+  "patterns": {
+    "buzzwords": [
+      "\\bdelve(?:s|d|ing)?\\b",
+      "\\btapestry\\b",
+      "\\bunderscore(?:s|d|ing)?\\b",
+      "\\bpivotal\\b",
+      "\\bmultifaceted\\b",
+      "\\bfoster(?:s|ed|ing)?\\b",
+      "\\bnuanced\\b",
+      "\\btestament\\b",
+      "\\blandscape\\b",
+      "\\belevat(?:e|es|ed|ing)\\b",
+      "\\bseamless(?:ly)?\\b",
+      "\\btransformative\\b",
+      "\\bdouble-edged sword\\b",
+      "\\bgame[- ]changer\\b",
+      "\\bvibrant ecosystem\\b",
+      "\\bprofound impact\\b",
+      "\\bcrucial role\\b",
+      "\\bunlock(?:s|ed|ing)?\\s+(?:the\\s+)?(?:full\\s+)?potential\\b",
+      "\\bnavigat(?:e|es|ed|ing)\\s+(?:a|the)\\s+complex\\b"
+    ],
+    "hedges_and_scaffolding": [
+      "\\bit is important to note\\b",
+      "\\bit(?:'s| is) worth noting\\b",
+      "\\bcan potentially\\b",
+      "\\boften tends to\\b",
+      "\\bin today(?:'s|s) (?:fast-paced|digital|modern|evolving) world\\b",
+      "\\blet(?:'s| us) (?:dive|delve) (?:in|into)\\b",
+      "\\bplays a (?:crucial|vital|key|pivotal) role\\b",
+      "\\bat the end of the day\\b",
+      "\\bby embracing\\b[^.!?]{1,50}\\bcan\\b"
+    ],
+    "contrastive_loops": [
+      "\\bnot\\s+(?:just|only|merely)\\b[^.!?]{1,70}\\bbut\\b",
+      "\\bit(?:'s| is)\\s+not\\s+about\\b[^.!?]{1,70}[—\\-:,]\\s*it(?:'s| is)\\s+about\\b",
+      "\\bless about\\b[^.!?]{1,60}\\band more about\\b"
+    ],
+    "trailing_participles": [
+      ",\\s+(?:highlighting|ensuring|showcasing|underscoring|fostering|demonstrating|reflecting|enabling|emphasizing|creating a|paving the way)\\b[^.!?]*[.!?]"
+    ],
+    "signposts": [
+      "\\bmoreover\\b",
+      "\\bfurthermore\\b",
+      "\\badditionally\\b",
+      "\\bultimately\\b",
+      "\\bconsequently\\b",
+      "\\bnonetheless\\b",
+      "\\bon the other hand\\b",
+      "\\bin conclusion\\b",
+      "\\bto summarize\\b"
+    ],
+    "nominalizations": [
+      "\\butilization\\b",
+      "\\bimplementation\\b",
+      "\\boptimization\\b",
+      "\\bfacilitation\\b",
+      "\\bmaximization\\b",
+      "\\bstreamlining\\b",
+      "\\bleveraging\\b",
+      "\\bsynerg(?:y|ies|ize)\\b",
+      "\\boperationaliz(?:e|ation|ing)\\b",
+      "\\bprioritization\\b"
+    ],
+    "triads": [
+      "\\b[A-Za-z-]+,\\s+[A-Za-z-]+,\\s+and\\s+[A-Za-z-]+\\b"
+    ]
+  }
+}
